@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Undangan Pernikahan - Rizky & Nabila</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet"/>
+
+  <!-- File CSS kita -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ============================================
+    SECTION 1: HERO
+  ============================================ -->
+  <section id="hero">
+    <p class="label">Undangan Pernikahan</p>
+    <h1><em>Rizky</em></h1>
+    <span class="ampersand">&</span>
+    <h1><em>Nabila</em></h1>
+    <p class="date">Sabtu, 14 Juni 2025</p>
+    <div class="scroll-hint">Scroll</div>
+  </section>
+
+  <!-- ============================================
+    SECTION 2: PEMBUKA
+  ============================================ -->
+  <section id="pembuka">
+    <div class="arabic">بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ</div>
+    <div class="divider"><span></span><i>✦</i><span></span></div>
+    <p>
+      Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud<br>
+      menyelenggarakan acara pernikahan putra-putri kami.
+    </p>
+    <p class="ayat">
+      "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan<br>
+      untukmu pasangan dari jenismu sendiri." — QS. Ar-Rum: 21
+    </p>
+  </section>
+
+  <!-- ============================================
+    SECTION 3: PASANGAN
+  ============================================ -->
+  <section id="pasangan">
+    <h2>Mempelai</h2>
+    <div class="couple-grid">
+
+      <div class="person">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&h=200&fit=crop&crop=face" alt="Rizky" />
+        <span class="name">Rizky Pratama</span>
+        <span class="putra">Putra pertama dari<br>Bpk. Ahmad & Ibu Sari</span>
+      </div>
+
+      <div class="and-symbol">&</div>
+
+      <div class="person">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&h=200&fit=crop&crop=face" alt="Nabila" />
+        <span class="name">Nabila Rahmawati</span>
+        <span class="putra">Putri pertama dari<br>Bpk. Hendra & Ibu Dewi</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================
+    SECTION 4: COUNTDOWN
+  ============================================ -->
+  <section id="countdown">
+    <h2>Menuju Hari Bahagia</h2>
+    <div class="countdown-grid">
+      <div class="cd-box"><span class="num" id="cd-hari">00</span><span class="lbl">Hari</span></div>
+      <div class="cd-box"><span class="num" id="cd-jam">00</span><span class="lbl">Jam</span></div>
+      <div class="cd-box"><span class="num" id="cd-menit">00</span><span class="lbl">Menit</span></div>
+      <div class="cd-box"><span class="num" id="cd-detik">00</span><span class="lbl">Detik</span></div>
+    </div>
+  </section>
+
+  <!-- ============================================
+    SECTION 5: DETAIL ACARA
+  ============================================ -->
+  <section id="acara">
+    <h2>Detail Acara</h2>
+    <div class="acara-grid">
+
+      <div class="acara-card">
+        <div class="icon">🕌</div>
+        <h3>Akad Nikah</h3>
+        <p>Sabtu, 14 Juni 2025<br>08.00 — 10.00 WIB<br><br>Masjid Al-Ikhlas<br>Jl. Merdeka No. 12, Jakarta</p>
+        <a href="https://maps.google.com" target="_blank">Lihat Peta →</a>
+      </div>
+
+      <div class="acara-card">
+        <div class="icon">🎊</div>
+        <h3>Resepsi</h3>
+        <p>Sabtu, 14 Juni 2025<br>11.00 — 15.00 WIB<br><br>Gedung Serbaguna Melati<br>Jl. Sudirman No. 88, Jakarta</p>
+        <a href="https://maps.google.com" target="_blank">Lihat Peta →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================
+    SECTION 6: GALERI
+  ============================================ -->
+  <section id="galeri">
+    <h2>Galeri Foto</h2>
+    <div class="galeri-grid">
+      <img src="https://images.unsplash.com/photo-1583939411023-14783179e581?w=600&q=80" alt="foto 1"/>
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=400&q=80" alt="foto 2"/>
+      <img src="https://images.unsplash.com/photo-1529636444744-adffc9135a5e?w=400&q=80" alt="foto 3"/>
+      <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=400&q=80" alt="foto 4"/>
+      <img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=400&q=80" alt="foto 5"/>
+    </div>
+  </section>
+
+  <!-- ============================================
+    SECTION 7: MUSIK LATAR
+  ============================================ -->
+  <div id="music-player">
+    <button id="music-btn" onclick="toggleMusic()" title="Musik Latar">
+      <span id="music-icon">🎵</span>
+    </button>
+    <span id="music-label">Putar Musik</span>
+    <!-- Ganti URL src dengan file mp3 milikmu -->
+    <audio id="bg-music" loop>
+      <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3" type="audio/mpeg"/>
+    </audio>
+  </div>
+
+  <!-- ============================================
+    SECTION 8: AMPLOP DIGITAL
+  ============================================ -->
+  <section id="amplop">
+    <h2>Amplop Digital</h2>
+    <p class="sub">Bagi yang ingin memberikan hadiah secara digital</p>
+    <div class="amplop-grid">
+
+      <div class="amplop-card">
+        <div class="bank-logo">🏦</div>
+        <div class="bank-name">BCA</div>
+        <div class="rek-num" id="rek-bca">1234567890</div>
+        <div class="rek-name">a.n. Rizky Pratama</div>
+        <button class="btn-copy" onclick="salinRek('rek-bca', this)">Salin Nomor</button>
+      </div>
+
+      <div class="amplop-card">
+        <div class="bank-logo">🏦</div>
+        <div class="bank-name">Mandiri</div>
+        <div class="rek-num" id="rek-mandiri">0987654321</div>
+        <div class="rek-name">a.n. Nabila Rahmawati</div>
+        <button class="btn-copy" onclick="salinRek('rek-mandiri', this)">Salin Nomor</button>
+      </div>
+
+      <div class="amplop-card">
+        <div class="bank-logo">💚</div>
+        <div class="bank-name">GoPay / OVO</div>
+        <div class="rek-num" id="rek-gopay">0812-3456-7890</div>
+        <div class="rek-name">a.n. Nabila Rahmawati</div>
+        <button class="btn-copy" onclick="salinRek('rek-gopay', this)">Salin Nomor</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================
+    SECTION 9: RSVP & UCAPAN
+  ============================================ -->
+  <section id="rsvp">
+    <h2>Ucapan & Kehadiran</h2>
+    <p>Kirimkan doa dan ucapan terbaik untuk kami 💌</p>
+
+    <form class="rsvp-form" onsubmit="kirimUcapan(event)">
+      <input type="text"    id="inp-nama"  placeholder="Nama Kamu" required />
+      <textarea             id="inp-pesan" placeholder="Tuliskan ucapan & doa terbaik..."></textarea>
+      <select               id="inp-hadir">
+        <option value="">-- Konfirmasi Kehadiran --</option>
+        <option value="hadir">✅ Insya Allah Hadir</option>
+        <option value="tidak">❌ Mohon Maaf, Tidak Bisa Hadir</option>
+        <option value="mungkin">🤔 Masih Belum Pasti</option>
+      </select>
+      <button class="btn-gold" type="submit">Kirim Ucapan</button>
+    </form>
+
+    <div id="ucapan-list"></div>
+  </section>
+
+  <!-- ============================================
+    SECTION 10: PETA
+  ============================================ -->
+  <section id="peta">
+    <h2>Lokasi Acara</h2>
+    <p class="sub">Gedung Serbaguna Melati, Jl. Sudirman No. 88, Jakarta</p>
+    <div class="map-container">
+      <!-- Ganti src di bawah dengan embed Google Maps lokasi aslimu -->
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126920.40898590543!2d106.72219957832031!3d-6.229386800000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e945e34b9d%3A0x5371bf0fdad786a2!2sJakarta!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+        allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+    <a class="btn-maps" href="https://maps.google.com" target="_blank">🗺️ Buka di Google Maps</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    Dibuat dengan ❤️ untuk <span>Rizky & Nabila</span> · 14 Juni 2025
+  </footer>
+
+  <!-- File JS kita — taruh di BAWAH body agar HTML sudah terbaca dulu -->
+  <script src="script.js"></script>
+
+</body>
+</html>
